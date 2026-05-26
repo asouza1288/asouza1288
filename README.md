@@ -54,10 +54,7 @@
 
 ## 📌 Projetos em destaque
 
-🔹 Sistema de login (Spring Boot + Angular)  
-🔹 API REST de cadastro de usuários  
-🔹 Sistema de tarefas (To-Do List Full Stack)  
-🔹 Dashboard administrativo  
+
 
 ---
 
