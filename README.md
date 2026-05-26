@@ -3,17 +3,17 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d6efd,100:20c997&height=180&section=header&text=Olá,%20eu%20sou%20a%20Ana%20Souza!&fontSize=35&fontColor=ffffff" />
 </p>
 
-<h3 align="center">💻 Developer Full Stack </h3>
+<h3 align="center">💻 Desenvolvedora Backend </h3>
 
 <p align="center">
-  ☕ Java • 🌱 Spring Boot • ⚡ Angular • 🚀 
+  ☕ Java • 🌱 Spring Boot • ⚡ APIs REST • 🚀 
 </p>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-- 📚 Estudante de ADS na Unisanta, foco em Full Stack
+- 📚 Estudante de ADS na Unisanta
 - 🔧 Foco em backend com Java e Spring Boot
 - 🎨 Aprendendo frontend com Angular
 - 🌱 Evoluindo todos os dias na área de tecnologia
@@ -63,7 +63,7 @@
 
 ## 📊 Objetivo
 
-Conquistar minha primeira vaga como desenvolvedora Full Stack e evoluir na área de tecnologia, atuando com sistemas reais em produção.
+Conquistar minha primeira vaga como desenvolvedora de sistemas e evoluir na área de tecnologia, atuando com sistemas reais em produção.
 
 ---
 
