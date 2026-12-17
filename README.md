@@ -21,5 +21,5 @@ Formada em **Análise e Desenvolvimento de Sistemas (ADS)** e focada em **Engenh
 ---
 
 #### 📫 Vamos nos conectar?
-* [LinkedIn](https://linkedin.com)
+* [LinkedIn] (https://www.linkedin.com/in/asouza1288/)
 
